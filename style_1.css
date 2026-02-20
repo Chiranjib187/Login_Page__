@@ -1,0 +1,80 @@
+*{
+    margin: 0;
+    padding: 0  ;
+    box-sizing: border-box;
+}
+
+.background{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100vw;
+    height: 100vh;
+    background-image: url(sergei-a--heLWtuAN3c-unsplash.jpg);
+    background-size: cover;
+}
+
+.loginpage{
+    width: 40%;
+    height: 60%;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    background-color: rgba(255, 255, 255, 0.438);
+    border-radius: 3% ;
+    backdrop-filter: blur(1.5px);
+}
+
+h1{
+    margin-bottom: 20px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: rgb(0, 0, 0);
+    gap: 1px;
+    font-size: 70px;
+}
+.logindetails{
+   display: flex;
+   flex-direction: column;
+   gap: 1px;
+}
+
+.Remeber{
+    display: flex;
+    align-items: center;
+    width: 52%;
+    margin-top: 10px;
+}
+
+.rem-left{
+    flex: 1;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+input[type="text"], input[type="password"]{
+    width: 300px;
+    height: 40px;
+    border-radius: 5px;
+    border: 1px solid gray;
+    padding: 10px;
+    font-size: 16px;
+    margin-bottom: 15px;
+}
+
+button{
+    width: 300px;
+    height: 45px;
+    border-radius: 5px;
+    border: none;
+    background-color: rgb(0, 123, 255);
+    color: white;
+    font-size: 18px;
+    cursor: pointer;
+    margin-top: 20px;
+}
+
+button:hover{
+    background-color: rgb(0, 105, 217);
+}
